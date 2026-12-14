@@ -3,14 +3,14 @@ title: "Flow Matching VLA for Robotic Manipulation"
 project_type : research
 permalink: /research/vla_v1
 date: 2026-12-14
-excerpt: 'Master''s research carried out at Northeastern University. Developed a flow matching based vision-language-action model for robotic manipulation. Used pretrained CLIP to process vision and language data. Used a Diffusion Transformer backbone to process noisy action sequences and proprioception data. Achieved 76.7% average success rate on Meta-World benchmark.<br><br><img src="https://adi3e08.github.io/files/research/vla_v1/metaworld_tasks.png" width="65%"/>'
+excerpt: 'Master''s research carried out at Northeastern University. Developed a flow matching based vision-language-action model for robotic manipulation. Used pretrained CLIP to process vision and language data. Used a Diffusion Transformer backbone to process noisy action sequences and proprioception data. Achieved 86.4% average success rate on Meta-World benchmark.<br><br><img src="https://adi3e08.github.io/files/research/vla_v1/metaworld_tasks.png" width="65%"/>'
 author_profile: False
 ---
 Adithya Ramesh.<br>
 Master's research carried out at <a href="https://https://www.northeastern.edu//" target="_blank">Northeastern University</a>. 
 
 ## Abstract
-Developed a flow matching based vision-language-action model for robotic manipulation. Used pretrained CLIP to process vision and language data. Used a Diffusion Transformer backbone to process noisy action sequences and proprioception data. Achieved 76.7% average success rate on Meta-World benchmark.<br>
+Developed a flow matching based vision-language-action model for robotic manipulation. Used pretrained CLIP to process vision and language data. Used a Diffusion Transformer backbone to process noisy action sequences and proprioception data. Achieved 86.4% average success rate on Meta-World benchmark.<br>
 
 ## Robot learning approaches
 Over the last decade, reinforcement learning (RL) has been the most popular approach for robot learning. RL can learn policies from scratch via environment interaction. However, RL
@@ -85,7 +85,7 @@ Each transformer block consists of self attention, cross attention and an MLP. T
 </p>
 
 ## Results
-We evaluate on all 50 Meta-World tasks, which are grouped into four difficulty levels. Our model achieves **76.7%** average success rate over all difficulty levels.
+We evaluate on all 50 Meta-World tasks, which are grouped into four difficulty levels. Our model achieves **86.4%** average success rate over all tasks.
 
 | Difficulty level | Success rate (%) |
 |------------------|------------------|
@@ -94,7 +94,9 @@ We evaluate on all 50 Meta-World tasks, which are grouped into four difficulty l
 | Hard (6 tasks) | 38.3 |
 | Very hard (5 tasks) | 84.0 |
 | Average across difficulty levels | 76.7 |
+| Average across all 50 tasks| 86.4 |
 
+<!--
 For reference, we show success rates of other methods on Meta-World, as reported in the SmolVLA paper.
 
 | Method | Pretrained | Easy | Medium | Hard | Very Hard | Avg. |
@@ -106,6 +108,7 @@ For reference, we show success rates of other methods on Meta-World, as reported
 | SmolVLA (0.24B) | No | 86.43 | 46.36 | 35 | 60 | 56.95 |
 | SmolVLA (0.45B) | No | 82.5 | 41.8 | 45.0 | 60.0 | 57.3 |
 | SmolVLA (2.25B) | No | 87.14 | 51.82 | 70 | 64 | 68.24 |
+-->
 
 ## Videos
 We show the behaviour learnt by our model below.
@@ -115,5 +118,7 @@ We show the behaviour learnt by our model below.
 </video>
 </div>
 
+<!--
 ## Code
 You can find the code used in this project here, <a href="https://github.com/adi3e08/Physics_Informed_Model_Based_RL/tree/main/env/reacher" target="_blank">code</a>.
+-->

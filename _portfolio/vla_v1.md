@@ -3,11 +3,11 @@ title: "Flow Matching VLA for Robotic Manipulation"
 project_type : research
 permalink: /research/vla_v1
 date: 2026-12-14
-excerpt: 'Masters research carried out at Northeastern University. Developed a flow matching based vision-language-action model for robotic manipulation. Used pretrained CLIP to process vision and language data. Used a Diffusion Transformer backbone to process noisy action sequences and proprioception data. Achieved 86.4% average success rate on Meta-World benchmark.<br><br><img src="https://adi3e08.github.io/files/research/vla_v1/metaworld_tasks.png" width="100%"/>'
+excerpt: 'Master''s research carried out at Northeastern University. Developed a flow matching based vision-language-action model for robotic manipulation. Used pretrained CLIP to process vision and language data. Used a Diffusion Transformer backbone to process noisy action sequences and proprioception data. Achieved 76.7% average success rate on Meta-World benchmark.<br><br><img src="https://adi3e08.github.io/files/research/vla_v1/metaworld_tasks.png" width="75%"/>'
 author_profile: False
 ---
 Adithya Ramesh.<br>
-Master's research carried out at <a href="https://https://www.northeastern.edu//" target="_blank">Northeastern University</a>.
+Master's research carried out at <a href="https://https://www.northeastern.edu//" target="_blank">Northeastern University</a>. Developed a flow matching based vision-language-action model for robotic manipulation. Used pretrained CLIP to process vision and language data. Used a Diffusion Transformer backbone to process noisy action sequences and proprioception data. Achieved 76.7% average success rate on Meta-World benchmark.<br>
 
 <h3><a href="https://github.com/adi3e08/pimbrl" target="_blank">Code</a> </h3>
 
@@ -36,9 +36,9 @@ a_t^{\tau} = \tau \, a_t + (1-\tau)\,\epsilon
 \frac{d a_t^{\tau}}{d\tau} = a_t - \epsilon
 \\]
 
-We learn a vector field $v_\theta(a_t^{\tau}, o_t, \tau)$ that predicts the flow velocity given the noisy action, observation and flow time. The loss function for training is the MSE between the predicted flow velocity and the true flow velocity,
+We learn a vector field $v\_\theta(a\_t^{\tau}, o\_t, \tau)$ that predicts the flow velocity given the noisy action, observation and flow time. The loss function for training is the MSE between the predicted flow velocity and the true flow velocity,
 \\[
-\mathcal{L}(\theta) = \mathbb{E}_{\tau \sim \mathcal{U}[0,1],\; \epsilon \sim \mathcal{N}(0,I),\; (o_t, a_t) \sim \mathcal{D}} \Big[ \big\\| v_\theta\big(\tau \, a_t + (1-\tau)\,\epsilon,\; o_t,\; \tau\big) - (a_t - \epsilon) \big\\|^2 \Big]
+\mathcal{L}(\theta) = \mathbb{E}\_{\tau \sim \mathcal{U}[0,1],  \epsilon \sim \mathcal{N}(0,I),  (o\_t, a\_t) \sim \mathcal{D}} \Big[ \big\Vert v\_\theta\big(\tau   a\_t + (1-\tau) \epsilon,  o\_t,  \tau\big) - (a\_t - \epsilon) \big\Vert^2 \Big]
 \\]
 
 At inference, we start from $\epsilon \sim \mathcal{N}(0, I)$ and numerically integrate the vector field over the flow time interval $\tau \in [0, 1]$ to get the predicted action $\hat{a}_t$.

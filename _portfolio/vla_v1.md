@@ -85,7 +85,7 @@ Each transformer block consists of self attention, cross attention and an MLP. T
 </p>
 
 ## Results
-We evaluate on all 50 Meta-World tasks, which are grouped into four difficulty levels. Our model achieves an **86.4%** average success rate over all 50 tasks.
+We evaluate on all 50 Meta-World tasks, which are grouped into four difficulty levels. Our model achieves **76.7%** average success rate over all difficulty levels.
 
 | Difficulty level | Success rate (%) |
 |------------------|------------------|

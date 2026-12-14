@@ -9,8 +9,6 @@ author_profile: False
 Adithya Ramesh.<br>
 Master's research carried out at <a href="https://https://www.northeastern.edu//" target="_blank">Northeastern University</a>. 
 
-<h3><a href="https://github.com/adi3e08/pimbrl" target="_blank">Code</a> </h3>
-
 ## Abstract
 Developed a flow matching based vision-language-action model for robotic manipulation. Used pretrained CLIP to process vision and language data. Used a Diffusion Transformer backbone to process noisy action sequences and proprioception data. Achieved 76.7% average success rate on Meta-World benchmark.<br>
 
@@ -116,3 +114,6 @@ We show the behaviour learnt by our model below.
   <source src="https://adi3e08.github.io/files/research/vla_v1/results.mp4" type="video/mp4">
 </video>
 </div>
+
+## Code
+You can find the code used in this project here, <a href="https://github.com/adi3e08/Physics_Informed_Model_Based_RL/tree/main/env/reacher" target="_blank">code</a>.

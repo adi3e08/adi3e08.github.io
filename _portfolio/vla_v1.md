@@ -3,7 +3,7 @@ title: "Flow Matching VLA for Robotic Manipulation"
 project_type : research
 permalink: /research/vla_v1
 date: 2026-12-14
-excerpt: 'Master's research carried out at Northeastern University. Developed a flow matching based vision-language-action model for robotic manipulation. Used pretrained CLIP to process vision and language data. Used a Diffusion Transformer backbone to process noisy action sequences and proprioception data. Achieved 86.4% average success rate on Meta-World benchmark.<br><br><img src="https://adi3e08.github.io/files/research/vla_v1/metaworld_tasks.png" width="100%"/>'
+excerpt: 'Masters research carried out at Northeastern University. Developed a flow matching based vision-language-action model for robotic manipulation. Used pretrained CLIP to process vision and language data. Used a Diffusion Transformer backbone to process noisy action sequences and proprioception data. Achieved 86.4% average success rate on Meta-World benchmark.<br><br><img src="https://adi3e08.github.io/files/research/vla_v1/metaworld_tasks.png" width="100%"/>'
 author_profile: False
 ---
 Adithya Ramesh.<br>

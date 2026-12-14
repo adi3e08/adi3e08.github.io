@@ -3,13 +3,16 @@ title: "Flow Matching VLA for Robotic Manipulation"
 project_type : research
 permalink: /research/vla_v1
 date: 2026-12-14
-excerpt: 'Master''s research carried out at Northeastern University. Developed a flow matching based vision-language-action model for robotic manipulation. Used pretrained CLIP to process vision and language data. Used a Diffusion Transformer backbone to process noisy action sequences and proprioception data. Achieved 76.7% average success rate on Meta-World benchmark.<br><br><img src="https://adi3e08.github.io/files/research/vla_v1/metaworld_tasks.png" width="75%"/>'
+excerpt: 'Master''s research carried out at Northeastern University. Developed a flow matching based vision-language-action model for robotic manipulation. Used pretrained CLIP to process vision and language data. Used a Diffusion Transformer backbone to process noisy action sequences and proprioception data. Achieved 76.7% average success rate on Meta-World benchmark.<br><br><p align="center"><img src="https://adi3e08.github.io/files/research/vla_v1/metaworld_tasks.png" width="50%"/></p>'
 author_profile: False
 ---
 Adithya Ramesh.<br>
-Master's research carried out at <a href="https://https://www.northeastern.edu//" target="_blank">Northeastern University</a>. Developed a flow matching based vision-language-action model for robotic manipulation. Used pretrained CLIP to process vision and language data. Used a Diffusion Transformer backbone to process noisy action sequences and proprioception data. Achieved 76.7% average success rate on Meta-World benchmark.<br>
+Master's research carried out at <a href="https://https://www.northeastern.edu//" target="_blank">Northeastern University</a>. 
 
 <h3><a href="https://github.com/adi3e08/pimbrl" target="_blank">Code</a> </h3>
+
+## Abstract
+Developed a flow matching based vision-language-action model for robotic manipulation. Used pretrained CLIP to process vision and language data. Used a Diffusion Transformer backbone to process noisy action sequences and proprioception data. Achieved 76.7% average success rate on Meta-World benchmark.<br>
 
 ## Robot learning approaches
 Over the last decade, reinforcement learning (RL) has been the most popular approach for robot learning. RL can learn policies from scratch via environment interaction. However, RL
@@ -93,7 +96,6 @@ We evaluate on all 50 Meta-World tasks, which are grouped into four difficulty l
 | Hard (6 tasks) | 38.3 |
 | Very hard (5 tasks) | 84.0 |
 | Average across difficulty levels | 76.7 |
-| Overall (50 tasks) | 86.4 |
 
 For reference, we show success rates of other methods on Meta-World, as reported in the SmolVLA paper.
 
@@ -108,9 +110,9 @@ For reference, we show success rates of other methods on Meta-World, as reported
 | SmolVLA (2.25B) | No | 87.14 | 51.82 | 70 | 64 | 68.24 |
 
 ## Videos
-We show a behaviour learnt by our model below.
+We show the behaviour learnt by our model below.
 <div align="center">
  <video title="Meta-World" style="outline:none; width:40%;" controls>
-  <source src="https://adi3e08.github.io/files/research/vla_v1/result.mp4" type="video/mp4">
+  <source src="https://adi3e08.github.io/files/research/vla_v1/results.mp4" type="video/mp4">
 </video>
 </div>

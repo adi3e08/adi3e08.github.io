@@ -118,7 +118,5 @@ We show the behaviour learnt by our model below.
 </video>
 </div>
 
-<!--
 ## Code
-You can find the code used in this project here, <a href="https://github.com/adi3e08/Physics_Informed_Model_Based_RL/tree/main/env/reacher" target="_blank">code</a>.
--->
+You can find the code used in this project here, <a href="https://github.com/adi3e08/flow_matching_VLA_v1" target="_blank">code</a>.

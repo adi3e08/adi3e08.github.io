@@ -3,14 +3,14 @@ title: "Flow Matching VLA for Robotic Manipulation"
 project_type : research
 permalink: /research/vla_v1
 date: 2026-12-14
-excerpt: 'Master''s research carried out at Northeastern University. Developed a flow matching based vision-language-action model for robotic manipulation. Used pretrained CLIP to process vision and language data. Used a Diffusion Transformer backbone to process noisy action sequences and proprioception data. Achieved 86.4% average success rate on Meta-World benchmark.<br><br><img src="https://adi3e08.github.io/files/research/vla_v1/metaworld_tasks.png" width="65%"/>'
+excerpt: 'Master''s research carried out at Northeastern University. Developed a flow matching based vision-language-action model for robotic manipulation. Encoded camera images and task instructions using pretrained CLIP. Trained a Diffusion Transformer to denoise action sequences conditioned on vision-language features and proprioception. Achieved 86.4% average success rate on Meta-World benchmark.<br><br><img src="https://adi3e08.github.io/files/research/vla_v1/metaworld_tasks.png" width="65%"/>'
 author_profile: False
 ---
 Adithya Ramesh.<br>
 Master's research carried out at <a href="https://https://www.northeastern.edu//" target="_blank">Northeastern University</a>. 
 
 ## Abstract
-Developed a flow matching based vision-language-action model for robotic manipulation. Used pretrained CLIP to process vision and language data. Used a Diffusion Transformer backbone to process noisy action sequences and proprioception data. Achieved 86.4% average success rate on Meta-World benchmark.<br>
+Developed a flow matching based vision-language-action model for robotic manipulation. Encoded camera images and task instructions using pretrained CLIP. Trained a Diffusion Transformer to denoise action sequences conditioned on vision-language features and proprioception. Achieved 86.4% average success rate on Meta-World benchmark.<br>
 
 ## Robot learning approaches
 Over the last decade, reinforcement learning (RL) has been the most popular approach for robot learning. RL can learn policies from scratch via environment interaction. However, RL
